@@ -1,12 +1,12 @@
-public class main {
+class Find_the_largest_element_in_an_array{
     public static void main(String[] args) {
-        int arr[] = {4,7,4,9,2,1};
-        int l = arr[0];
-        for(int i=0;i<arr.length; i++){
-            if(l<=arr[i]){
-                l = arr[i];
+        int[] arr = {10, 25, 7, 42, 18};
+        int max = arr[0];
+        for (int i = 1; i < arr.length; i++) {
+            if (arr[i] > max) {
+                max = arr[i];
             }
         }
-        System.out.println("largest number of array is : " + l);
+        System.out.println("The largest element in the array is: " + max);
     }
 }
